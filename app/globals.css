@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Glass UI utilities */
+.glass {
+  @apply bg-white/50 backdrop-blur-md border border-white/30 shadow-glass;
+}
+.glass-dark {
+  @apply bg-slate-900/40 backdrop-blur-md border border-white/10 shadow-glass;
+}
+
+/* Base */
+:root { color-scheme: light; }
+html { scroll-behavior: smooth; }
+body { @apply bg-gradient-to-b from-slate-50 to-slate-100 text-slate-800 antialiased; }
+.container { @apply mx-auto px-4 sm:px-6 lg:px-8; }
+.btn {
+  @apply inline-flex items-center justify-center rounded-xl px-5 py-3 font-medium bg-brand-blue text-white hover:opacity-90 transition;
+}
+.card { @apply glass rounded-2xl p-6; }
+.kbd { @apply inline-flex items-center rounded-md border border-slate-300 px-2 py-0.5 text-xs font-medium text-slate-700 bg-white/70; }
+
+/* Simple grid helpers */
+.grid-3 { @apply grid gap-4 sm:grid-cols-2 lg:grid-cols-3; }
+.grid-2 { @apply grid gap-4 sm:grid-cols-2; }
